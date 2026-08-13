@@ -1,0 +1,56 @@
+
+<script>
+   /* var initial=prompt("enter your initial")
+    console.log("your initial is:"+initial)
+    var name=prompt("enter your name")
+    console.log( "your name is:"+name)
+    var num=prompt ("enter your phone number")
+    console.log( "your number is:+91"+num)
+    var dept=prompt("enter your department")
+    console.log("your department is: "+dept)
+    var  rollno=prompt(" enter your rollno")
+    console.log("your rollno is:"+rollno)
+    var CGPA=prompt("enter your CGPA")
+    console.log( "your cgpa is:"+CGPA)
+    var college=prompt("enter your college")
+    console.log("your college is:"+college)*/
+    var employeename;
+    while (true) {
+       employeename=prompt("enter your name");
+    if (/^[a-zA-Z]+$/ .test(employeename)){
+      cap=employeename.charAt(0).toUpperCase()+employeename.slice(1);
+      break;
+
+    } else {
+      alert("Invalid name. Please enter only character.")
+    }
+   }
+    
+   var empid;
+   while (true) {
+      empid=prompt("enter your empid")
+      numeric=Number(empid)
+      
+
+      if(empid>=101 && empid<=301 || empid>=402 && empid<=500){
+         alert("your part of the company")
+          break;
+      }
+      else{
+         alert("not part of the company")
+      }
+   }
+    console.log(numeric)
+    var salary=prompt("enter your salary")
+    var HRA=prompt("HRA")
+    var DRA=prompt("DRA")
+    var otherallowance=prompt("otherallowance")
+    a=Number(salary)
+    b=Number(HRA)
+    c=Number(DRA)
+    d=Number(otherallowance)
+    var grosssalary=a+b+c+d;
+    var bonus =200;
+    grosssalary+=bonus;
+    console.log("hi "+cap+" your salary include bonus,grosssalary: Rs "+grosssalary);
+</script>

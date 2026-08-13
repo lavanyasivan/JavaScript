@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label>consumer name</label>
+    <input type="text" id="name"  placeholder=" enter your name"><br><br>
+    <label>consumer number</label>
+    <input type="number" id="num" placeholder="enter your number"><br><br>
+    <label>unit in number</label>
+    <input type="number" id="number" placeholder="enter your unit"><br><br>
+    <button type="submit" onclick="myfunc()" value="submit">submit</button>
+    <p id="res">total price:</p>
+</body>
+<script>
+    function myfunc(){
+        let number=document.getElementById("number").value
+    if(number<=50){
+        result=5+20/100
+    /* document.writeln("RS:",result) */
+    }
+    else if(number>=51&&number<=75){
+        let temp=5
+        temp+=10
+        result=temp+20/100
+        /* document.writeln("RS ",result) */
+
+    }
+    else if(number>=76&&number<=100){
+        let temp=5
+        let temp1=10
+        let temp2=15
+        result=(temp+temp1+temp2)+20/100
+       /*  document.writeln("RS :",result) */
+    }
+    else if(number>260){
+        let temp=5
+        let temp1=10
+        let temp2=15
+        let temp3=20
+        result=(temp+temp1+temp2+temp3)+20/100
+        /* document.writeln("RS:",result) */
+    }
+    document.getElementById('res').innerHTML=`<h2>${result}</h2>`}
+</script>
+</html>

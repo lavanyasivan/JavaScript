@@ -1,0 +1,238 @@
+<script>
+    alert("only pizza,burger,chikenrice,pasta,briyani are available..!so enter any one")
+    while(true){
+       var order=prompt("enter the food you want to order")
+       if(order==""){
+        alert("must enter food name")
+       }
+       else if(order=="pizza"){
+        var place=prompt("you choose "+order+". should we place the order? (yes/no):")
+        if(place=="yes"){
+         var food =prompt("your order can be delivered within 10 minutes.do you agree?(yes/no):")
+         if(food=="yes"){
+         alert("order confirmed! your "+order+" will arrive soon.")
+         console.log("order confirmed!your "+order+" will arrive soon.")
+          var fd=prompt("Do you want quantity?(yes/no)")
+           if(fd=="yes"){
+            var quantity=prompt("ask for the quantity")
+             quant=Number(quantity)
+             console.log("quantity="+quant)
+             var items=prompt("how much num of items?")
+              it=Number(items)
+               console.log("items are="+it )
+                 var pizza=140;
+                defaultcharge=28;
+                 total=it*pizza
+                total+=defaultcharge
+                 alert("your total bill is="+total)
+                 console.log("your total bill is="+total)
+                  var address=prompt("enter your address")
+                  console.log("address="+address)
+                var payment=prompt("payment method (cash/UPI).")
+                console.log("payment method="+payment)
+                 alert("ok! confirm")
+                 break;
+                     }
+             else if(fd=="no"){
+                alert("sorry,i cannot find out address,quantity.")
+                break;
+              }
+            }        
+          else if(food=="no"){
+               alert("ok!carry on!")
+               console.log("ok!carry on!")
+               break;
+                }
+                }
+    else if(place=="no"){
+         alert("order cancelled")
+        console.log("order cancelled.")
+        break;
+      }
+     }
+    
+ else if(order=="burger"){
+        var place=prompt("you choose "+order+". should we place the order? (yes/no):")
+        if(place=="yes"){
+         var food =prompt("your order can be delivered within 10 minutes.do you agree?(yes/no):")
+         if(food=="yes"){
+         alert("order confirmed! your "+order+" will arrive soon.")
+         console.log("order confirmed!your "+order+" will arrive soon.")
+          var fd=prompt("DO you want quantity?(yes/no)")
+           if(fd=="yes"){
+            var quantity=prompt("ask for the quantity")
+             quant=Number(quantity)
+             console.log("quantity="+quant)
+             var items=prompt("how much num of items?")
+              it=Number(items)
+               console.log("items are="+it )
+                 var burger=150;
+                defaultcharge=28;
+                 total=it*burger
+                total+=defaultcharge
+                 alert("your total bill is="+total)
+                 console.log("your total bill is="+total)
+                  var address=prompt("enter your address")
+                  console.log("address="+address)
+                var payment=prompt("payment method (cash/UPI).")
+                console.log("payment method="+payment)
+                 alert("ok! confirm")
+                 break;
+                     }
+             else if(fd=="no"){
+                alert("sorry,i cannot find out address,quantity")
+                break;
+              }
+            }        
+          else if(food=="no"){
+               alert("ok!carry on!")
+               console.log("ok!carry on!")
+               break;
+                }
+                }
+    else if(place=="no"){
+         alert("order cancelled")
+        console.log("order cancelled.")
+          break;
+      }
+     }
+     else if(order=="chikenrice"){
+        var place=prompt("you choose "+order+". should we place the order? (yes/no):")
+        if(place=="yes"){
+         var food =prompt("your order can be delivered within 10 minutes.do you agree?(yes/no):")
+         if(food=="yes"){
+         alert("order confirmed! your "+order+" will arrive soon.")
+         console.log("order confirmed!your "+order+" will arrive soon.")
+          var fd=prompt("Do you want quantity?(yes/no)")
+           if(fd=="yes"){
+            var quantity=prompt("ask for the quantity")
+             quant=Number(quantity)
+             console.log("quantity="+quant)
+             var items=prompt("how much num of items?")
+              it=Number(items)
+               console.log("items are="+it )
+                 var chikenrice=100;
+                defaultcharge=28;
+                 total=it*chikenrice
+                total+=defaultcharge
+                 alert("your total bill is="+total)
+                 console.log("your total bill is="+total)
+                  var address=prompt("enter your address")
+                  console.log("address="+address)
+                var payment=prompt("payment method (cash/UPI).")
+                console.log("payment method="+payment)
+                 alert("ok! confirm")
+                 break;
+                     }
+             else if(fd=="no"){
+                alert("sorry,i cannot find out address,quantity")
+                break;
+              }
+            }        
+          else if(food=="no"){
+               alert("ok!carry on!")
+               console.log("ok!carry on!")
+               break;
+                }
+                }
+    else if(place=="no"){
+         alert("order cancelled")
+        console.log("order cancelled.")
+        break;
+      }
+     }
+     else if(order=="pasta"){
+        var place=prompt("you choose "+order+". should we place the order? (yes/no):")
+        if(place=="yes"){
+         var food =prompt("your order can be delivered within 10 minutes.do you agree?(yes/no):")
+         if(food=="yes"){
+         alert("order confirmed! your "+order+" will arrive soon.")
+         console.log("order confirmed!your "+order+" will arrive soon.")
+          var fd=prompt("Do you want quantity?(yes/no)")
+           if(fd=="yes"){
+            var quantity=prompt("ask for the quantity")
+             quant=Number(quantity)
+             console.log("quantity="+quant)
+             var items=prompt("how much num of items?")
+              it=Number(items)
+               console.log("items are="+it )
+                 var pasta=200;
+                defaultcharge=28;
+                 total=it*pasta
+                total+=defaultcharge
+                 alert("your total bill is="+total)
+                 console.log("your total bill is="+total)
+                  var address=prompt("enter your address")
+                  console.log("address="+address)
+                var payment=prompt("payment method (cash/UPI).")
+                console.log("payment method="+payment)
+                 alert("ok! confirm")
+                 break;
+                     }
+             else if(fd=="no"){
+                alert("sorry,i cannot find out address,quantity")
+                 break;
+              }
+            }        
+          else if(food=="no"){
+               alert("ok!carry on!")
+               console.log("ok!carry on!")
+                break;
+                }
+                }
+    else if(place=="no"){
+         alert("order cancelled")
+        console.log("order cancelled.")
+         break;
+      }
+     }
+     else if(order=="briyani"){
+        var place=prompt("you choose "+order+". should we place the order? (yes/no):")
+        if(place=="yes"){
+         var food =prompt("your order can be delivered within 10 minutes.do you agree?(yes/no):")
+         if(food=="yes"){
+         alert("order confirmed! your "+order+" will arrive soon.")
+         console.log("order confirmed!your "+order+" will arrive soon.")
+          var fd=prompt("Do you want quantity? (yes/no)")
+           if(fd=="yes"){
+            var quantity=prompt("ask for the quantity")
+             quant=Number(quantity)
+             console.log("quantity="+quant)
+             var items=prompt("how much num of items?")
+              it=Number(items)
+               console.log("items are="+it )
+                 var briyani=250;
+                defaultcharge=28;
+                 total=it*briyani
+                total+=defaultcharge
+                 alert("your total bill is="+total)
+                 console.log("your total bill is="+total)
+                  var address=prompt("enter your address")
+                  console.log("address="+address)
+                var payment=prompt("payment method (cash/UPI).")
+                console.log("payment method="+payment)
+                 alert("ok! confirm")
+                  break;
+                     }
+             else if(fd=="no"){
+                alert("sorry,i cannot find out address,quantity")
+                 break;
+              }
+            }        
+          else if(food=="no"){
+               alert("ok!carry on!")
+               console.log("ok!carry on!")
+                break;
+                }
+                }
+    else if(place=="no"){
+         alert("order cancelled")
+        console.log("order cancelled.")
+         break;
+      }
+     }
+     else{
+        alert("sorry!only pizza,burger,chikenrice,pasta,briyani are available....thank you!")
+         break;
+     }}
+</script>

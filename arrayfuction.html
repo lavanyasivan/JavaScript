@@ -1,0 +1,35 @@
+<script>
+  
+    var creditionals=[
+          admin={"username":"lavanya","password":"1234"},
+         manager={"username":"madhu","password":"2345"},
+          hr={"username":"sahana","password":"3456"}]
+         
+      function login(){
+          for(var i=0;i<3;i++){
+        var name=prompt("enter your username")
+        var pword=parseInt(prompt("enter your password"))
+       if(name==admin.username&&pword==admin.password){
+        console.log("admin name  is: ",name)
+        console.log("admin password is: ",pword)
+        
+       }
+        else if(name==manager.username&&pword==manager.password){
+          console.log("manager name is: ",name)
+          console.log("manager password is: ",pword)
+        
+          
+        }
+          else if(name==hr.username&&pword==hr.password){
+            console.log("Hr name is: ",name)
+            console.log("Hr password is: ",pword)
+            
+          }
+       else{
+        alert("please enter valid name and password")
+        continue;
+       }
+      return "login successfully" 
+    }}
+console.log(login())
+</script>

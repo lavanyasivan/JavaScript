@@ -1,0 +1,157 @@
+<script>
+    var ticketrange=prompt("enter ticket range")
+   
+    if(ticketrange =="balcony"){
+         var ticketbook=prompt("enter ticket booking")
+        if(ticketbook<=7){
+            
+            console.log("ticket range="+ticketrange)
+            console.log("ticketbook="+ticketbook)
+            perticketcost=550
+            alert("per ticket cost=Rs.550/-")
+            console.log("per ticket cost=Rs.550/-")
+            var coupon=prompt("Do you want food coupon?")
+            if(coupon=="yes"){
+                foodcoupon=100;
+               bookingcharge=27.5;
+               totalcost=(perticketcost*ticketbook)
+               totalcost+=bookingcharge;
+               totalcost+=foodcoupon;
+               console.log("total cost of ticket="+totalcost)
+            }
+            else if(coupon=="no"){
+            bookingcharge=27.5;
+            totalcost=(perticketcost*ticketbook)
+            totalcost+=bookingcharge;
+            console.log("total cost of ticket="+totalcost)
+            }
+        }
+        else{
+         alert("sorry,you can book only max 7 tickets per transaction")
+        }
+    }
+    else if(ticketrange=="elite1"){
+        var ticketbook=prompt("enter ticket booking")
+        if(ticketbook<=5){
+            console.log("ticket range="+ticketrange)
+            console.log("ticketbook="+ticketbook)
+             perticketcost=450
+            alert("per ticket cost=Rs.450/-")
+            console.log("per ticket cost=Rs.450/-")
+             var coupon=prompt("Do you want food coupon?")
+            if(coupon=="yes"){
+                foodcoupon=100;
+               bookingcharge=9;
+               totalcost=(perticketcost*ticketbook)
+               totalcost+=bookingcharge;
+               totalcost+=foodcoupon;
+               console.log("total cost of ticket="+totalcost)
+            }
+            else if(coupon=="no"){
+            bookingcharge=9;
+            totalcost=(perticketcost*ticketbook)
+            totalcost+=bookingcharge;
+            console.log("total cost of ticket="+totalcost)
+            }
+        }
+        else{
+            alert("sorry,you can book only max 5 tickets per transaction")
+        }
+        
+
+    }
+    else if(ticketrange=="elite2"){
+        
+        var ticketbook=prompt("enter ticket booking")
+        if(ticketbook<=4){
+            console.log("ticket range="+ticketrange)
+            console.log("ticketbook="+ticketbook)
+             perticketcost=400
+            alert("per ticket cost=Rs.400/-")
+            console.log("per ticket cost=Rs.400/-")
+             var coupon=prompt("Do you want food coupon?")
+            if(coupon=="yes"){
+                foodcoupon=100;
+               bookingcharge=7;
+               totalcost=(perticketcost*ticketbook)
+               totalcost+=bookingcharge;
+               totalcost+=foodcoupon;
+               console.log("total cost of ticket="+totalcost)
+            }
+            else if(coupon=="no"){
+            bookingcharge=7;
+            totalcost=(perticketcost*ticketbook)
+            totalcost+=bookingcharge;
+            console.log("total cost of ticket="+totalcost)
+            }
+        }
+        else{
+            alert("sorry,you can book only max 4 tickets per transaction")
+        }
+        
+    }
+        else if(ticketrange=="comfort"){
+        
+        var ticketbook=prompt("enter ticket booking")
+        if(ticketbook<=8){
+            console.log("ticket range="+ticketrange)
+            console.log("ticketbook="+ticketbook)
+             perticketcost=350
+            alert("per ticket cost=Rs.350/-")
+            console.log("per ticket cost=Rs.350/-")
+              var coupon=prompt("Do you want food coupon?")
+            if(coupon=="yes"){
+                foodcoupon=100;
+               bookingcharge=0;
+               totalcost=(perticketcost*ticketbook)
+               totalcost+=bookingcharge;
+               totalcost+=foodcoupon;
+               console.log("total cost of ticket="+totalcost)
+            }
+            else if(coupon=="no"){
+            bookingcharge=0;
+            totalcost=(perticketcost*ticketbook)
+            totalcost+=bookingcharge;
+            console.log("total cost of ticket="+totalcost)
+            }
+        }
+        else{
+            alert("sorry,you can book only max 8 tickets per transaction")
+        }
+        
+    }
+        else if(ticketrange=="basic"){
+        
+        var ticketbook=prompt("enter ticket booking")
+        if(ticketbook<=6){
+            console.log("ticket range="+ticketrange)
+            console.log("ticketbook="+ticketbook)
+             perticketcost=250
+            alert("per ticket cost=Rs.250/-")
+            console.log("per ticket cost=Rs.250/-")
+           var coupon=prompt("Do you want food coupon?")
+            if(coupon=="yes"){
+                foodcoupon=100;
+               bookingcharge=0;
+               totalcost=(perticketcost*ticketbook)
+               totalcost+=bookingcharge;
+               totalcost+=foodcoupon;
+               console.log("total cost of ticket="+totalcost)
+            }
+            else if(coupon=="no"){
+            bookingcharge=0;
+            totalcost=(perticketcost*ticketbook)
+            totalcost+=bookingcharge;
+            console.log("total cost of ticket="+totalcost)
+            }
+        }
+        else{
+            alert("sorry,you can book only max 6 tickets per transaction")
+        }
+        
+    }
+    else{
+        alert("sorry,invalid ticket range")
+    }
+    
+</script>

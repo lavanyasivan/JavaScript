@@ -1,0 +1,56 @@
+<!doctypehtml>
+<html>
+<body>
+<script>
+while(true){
+var ticket=prompt("Do you want to book a ticket?")
+if(ticket=="yes"){
+alert("only 10 seats available in the bus")
+var passenger=prompt("Are you sure you want to confirm the booking?")
+if(passenger=="yes"){
+alert("confirm")
+var count=parseInt(prompt("how many tickets you want?"))
+if(count>=3 && count<=10){
+alert("Number of tickets booked: "+count+" .your booking has been confirmed")
+
+}
+else{
+alert(" invallid tickets ")
+    break;}
+}
+else if(passenger=="no"){
+alert("ok!")
+break;
+}
+}
+else if(ticket=="no"){
+alert("ok! thank you")
+break;
+}
+
+var total=10;
+total-=count;
+if(total=="0"){
+alert("No of seats remaining " +total+" the bus is ready to travel")
+var name=prompt("enter your name")
+var date=prompt("enter date")
+var num=prompt("number of passenger")
+var from=prompt("your travel start place")
+var to=prompt("your travel ending place")
+alert("ok! happy journey!!!")
+break;
+}
+else{
+alert(total+" seats are available.plese wait for fill seats")
+var name=prompt("enter your name")
+var date=prompt("enter date")
+var num=prompt("number of passenger")
+var from=prompt("your travel start place")
+var to=prompt("your travel ending place")
+alert("ok! happy journey!!!")
+break;
+}
+}
+</script>
+</body>
+</html>

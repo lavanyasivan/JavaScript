@@ -1,0 +1,18 @@
+<script>
+  function cardInfo(name,ccv,cardnumber){
+    var name=prompt("enter your name")
+    var ccv=prompt("enter your ccv")
+    console.log(validation())
+
+  }
+  function validation(){
+    var cardnumber=prompt("enter your account number")
+    if(cardnumber.length===12){
+        return "valid card"
+    }
+    else{
+        return "invalid card"
+    }
+  }
+  cardInfo()
+</script>
